@@ -12,3 +12,5 @@ add('h2',b.title);add('p',b.author);let link=add('a','دانلود رایگان 
 $('#shelf').append(card)
 }
 }).catch(()=>$('#empty').textContent='برای دریافت فهرست، صفحه را دوباره بارگذاری کنید.');
+
+if(!document.querySelector('#contact'))document.querySelector('footer').insertAdjacentHTML('afterbegin','<a href="/about/#contact" class="btn">ارتباط با من</a>');
